@@ -35,3 +35,6 @@ The first 4 lines of each resource are CRUD
 * User sees list of own circles, but nobody else does 
 * Edit, change name and add or remove users from circle
 * Delete circle
+
+There should be a default circle where people are added if no circle was specified  
+Also there's a *virtual* circle where everybody of all circles is in 
