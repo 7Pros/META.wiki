@@ -47,3 +47,7 @@ Also there's a *virtual* circle where everybody of all circles are in
 #### Photos
 #### Mentions
 #### User Settings 
+
+## Other Ideas 
+
+Emoticons
