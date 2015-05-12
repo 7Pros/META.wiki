@@ -5,7 +5,7 @@
   - Sichtbarkeit eines Posts auf "Circles" beschränken
 - einem Benutzer folgen
   - "Freundschaft" wäre wenn man in einen besonderen "Circle" aufgenommen wird
-- Benutzerliste vs. Suche
+- ~~Benutzerliste vs.~~ Suche
 - Hashtags? -> Tagging
 - (private) Direktnachrichten
 
@@ -24,7 +24,7 @@ The first 4 lines of each resource are CRUD
 * Search for users by username (limit if others can find you) 
 
 #### Posts
-* Write, specify which circles are able to see the post, append photo
+* Write, specify which circles are able to see the post, append photo/s
 * View on its page
 * Edit, the author user can edit the  post, if created_at < updated_at show that edited 
 * Delete, the author user can delete the post 
