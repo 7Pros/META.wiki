@@ -43,6 +43,7 @@ Also there's a *virtual* circle where everybody of all circles are in
 
 ### Implicit resources
 
-Hashtags
-Photos
-Mentions
+#### Hashtags
+#### Photos
+#### Mentions
+#### User Settings 
