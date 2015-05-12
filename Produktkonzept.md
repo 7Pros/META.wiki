@@ -24,11 +24,13 @@ The first 4 lines of each resource are CRUD
 * Search for users by username (limit if others can find you) 
 
 #### Posts
-* Write
+* Write, specify which circles are able to see the post
 * View on its page
 * Edit, the author user can edit the  post, if created_at < updated_at show that edited 
 * Delete, the author user can delete the post 
 * Search for posts, by content (PostgreSQL search) 
+
+The circles of a post aren't cascading which means, that only the people in the circle can see the post. 
 
 #### Circles
 * User creates empty circle, with name and no other users in it
@@ -37,4 +39,4 @@ The first 4 lines of each resource are CRUD
 * Delete circle
 
 There should be a default circle where people are added if no circle was specified  
-Also there's a *virtual* circle where everybody of all circles is in 
+Also there's a *virtual* circle where everybody of all circles are in 
