@@ -40,3 +40,9 @@ The circles of a post aren't cascading which means, that only the people in the 
 
 There should be a default circle where people are added if no circle was specified  
 Also there's a *virtual* circle where everybody of all circles are in 
+
+### Implicit resources
+
+Hashtags
+Photos
+Mentions
