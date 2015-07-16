@@ -96,7 +96,15 @@ First we have to build a link between nodejs and node:
 
 <code>python manage.py runserver privatip</code>
 
+<code>python notification_server privatip</code>
+
+<code>redis-server --slaveof privatip 6379
+
 Add security rule to allow traffic to port 80. Move in the Amazon Interface to Security Groups>Inbound>Edit>Add rule>CustomTCP rule and source 80.
+
+Add security rule to allow traffic to port 9999. Go to the your EC2 Instances console, Security Groups>Inbound>Edit>Add rule>CustomTCP rule and source 0.0.0.0/16 9999.
+
+Add security rule to allow traffic to port 6379. Go to the your EC2 Instances console, Security Groups>Inbound>Edit>Add rule>CustomTCP rule and source 0.0.0.0/16 6379.
 
 Now you could test the reachability by typing the the public ip in the Adress-bar. 
 
